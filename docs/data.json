@@ -5,7 +5,7 @@
   "ida": "2027-02-05",
   "volta": "2027-02-10"
  },
- "atualizado_em": "2026-11-29T07:31:24.223Z",
+ "atualizado_em": "2026-11-29T10:06:41.298Z",
  "link": "https://www.google.com/travel/flights?hl=pt-br&gl=br&curr=BRL&tfs=CBwQAhonEgoyMDI3LTAyLTA1agcIARIDQ1dCcgcIARIDR0lHcgcIARIDU0RVGicSCjIwMjctMDItMTBqBwgBEgNHSUdqBwgBEgNTRFVyBwgBEgNDV0JAAUgBcAGYAQE&tfu=EgIIAQ",
  "preco_alvo": 900,
  "nivel_google": "typical",
@@ -14,8 +14,7 @@
   900
  ],
  "motivos": [
-  "abaixo do seu preço-alvo de R$ 900",
-  "13% abaixo da média recente"
+  "abaixo do seu preço-alvo de R$ 900"
  ],
  "ofertas": [
   {
@@ -218,6 +217,10 @@
   },
   {
    "quando": "2026-11-29T07:31:24.223Z",
+   "preco": 897
+  },
+  {
+   "quando": "2026-11-29T10:06:41.298Z",
    "preco": 897
   }
  ],
