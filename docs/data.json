@@ -5,7 +5,7 @@
   "ida": "2027-02-05",
   "volta": "2027-02-10"
  },
- "atualizado_em": "2026-11-29T22:02:22.415Z",
+ "atualizado_em": "2026-11-30T01:39:39.739Z",
  "link": "https://www.google.com/travel/flights?hl=pt-br&gl=br&curr=BRL&tfs=CBwQAhonEgoyMDI3LTAyLTA1agcIARIDQ1dCcgcIARIDR0lHcgcIARIDU0RVGicSCjIwMjctMDItMTBqBwgBEgNHSUdqBwgBEgNTRFVyBwgBEgNDV0JAAUgBcAGYAQE&tfu=EgIIAQ",
  "preco_alvo": 900,
  "nivel_google": "high",
@@ -30,16 +30,6 @@
    "companhias": "Gol",
    "origem": "CWB",
    "destino": "GIG",
-   "partida": "2027-02-05 17:50",
-   "chegada": "2027-02-06 06:45",
-   "duracao_min": 775,
-   "paradas": 2
-  },
-  {
-   "preco": 1030,
-   "companhias": "Gol",
-   "origem": "CWB",
-   "destino": "GIG",
    "partida": "2027-02-05 06:10",
    "chegada": "2027-02-05 20:00",
    "duracao_min": 830,
@@ -56,17 +46,7 @@
    "paradas": 2
   },
   {
-   "preco": 1342,
-   "companhias": "Gol",
-   "origem": "CWB",
-   "destino": "GIG",
-   "partida": "2027-02-05 15:00",
-   "chegada": "2027-02-05 20:20",
-   "duracao_min": 320,
-   "paradas": 2
-  },
-  {
-   "preco": 1796,
+   "preco": 1788,
    "companhias": "Gol",
    "origem": "CWB",
    "destino": "GIG",
@@ -76,7 +56,7 @@
    "paradas": 0
   },
   {
-   "preco": 1796,
+   "preco": 1788,
    "companhias": "Gol",
    "origem": "CWB",
    "destino": "GIG",
@@ -93,6 +73,26 @@
    "partida": "2027-02-05 18:35",
    "chegada": "2027-02-05 20:00",
    "duracao_min": 85,
+   "paradas": 0
+  },
+  {
+   "preco": 1923,
+   "companhias": "LATAM",
+   "origem": "CWB",
+   "destino": "GIG",
+   "partida": "2027-02-05 11:40",
+   "chegada": "2027-02-05 21:15",
+   "duracao_min": 575,
+   "paradas": 1
+  },
+  {
+   "preco": 1926,
+   "companhias": "Azul",
+   "origem": "CWB",
+   "destino": "GIG",
+   "partida": "2027-02-05 17:00",
+   "chegada": "2027-02-05 18:30",
+   "duracao_min": 90,
    "paradas": 0
   }
  ],
@@ -235,6 +235,10 @@
   },
   {
    "quando": "2026-11-29T22:02:22.415Z",
+   "preco": 1030
+  },
+  {
+   "quando": "2026-11-30T01:39:39.739Z",
    "preco": 1030
   }
  ],
