@@ -5,7 +5,7 @@
   "ida": "2027-02-05",
   "volta": "2027-02-10"
  },
- "atualizado_em": "2026-12-04T04:34:34.934Z",
+ "atualizado_em": "2026-12-04T07:43:21.224Z",
  "link": "https://www.google.com/travel/flights?hl=pt-br&gl=br&curr=BRL&tfs=CBwQAhonEgoyMDI3LTAyLTA1agcIARIDQ1dCcgcIARIDR0lHcgcIARIDU0RVGicSCjIwMjctMDItMTBqBwgBEgNHSUdqBwgBEgNTRFVyBwgBEgNDV0JAAUgBcAGYAQE&tfu=EgIIAQ",
  "preco_alvo": 900,
  "nivel_google": "high",
@@ -371,6 +371,10 @@
   },
   {
    "quando": "2026-12-04T04:34:34.934Z",
+   "preco": 1163
+  },
+  {
+   "quando": "2026-12-04T07:43:21.224Z",
    "preco": 1163
   }
  ],
