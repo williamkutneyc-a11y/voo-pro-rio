@@ -5,7 +5,7 @@
   "ida": "2027-02-05",
   "volta": "2027-02-10"
  },
- "atualizado_em": "2026-12-07T01:36:23.709Z",
+ "atualizado_em": "2026-12-07T04:34:24.060Z",
  "link": "https://www.google.com/travel/flights?hl=pt-br&gl=br&curr=BRL&tfs=CBwQAhonEgoyMDI3LTAyLTA1agcIARIDQ1dCcgcIARIDR0lHcgcIARIDU0RVGicSCjIwMjctMDItMTBqBwgBEgNHSUdqBwgBEgNTRFVyBwgBEgNDV0JAAUgBcAGYAQE&tfu=EgIIAQ",
  "preco_alvo": 900,
  "nivel_google": "high",
@@ -36,7 +36,7 @@
    "paradas": 2
   },
   {
-   "preco": 1547,
+   "preco": 1551,
    "companhias": "Gol",
    "origem": "CWB",
    "destino": "GIG",
@@ -46,27 +46,7 @@
    "paradas": 0
   },
   {
-   "preco": 1640,
-   "companhias": "Azul",
-   "origem": "CWB",
-   "destino": "GIG",
-   "partida": "2027-02-05 07:30",
-   "chegada": "2027-02-05 09:00",
-   "duracao_min": 90,
-   "paradas": 0
-  },
-  {
-   "preco": 1640,
-   "companhias": "Azul",
-   "origem": "CWB",
-   "destino": "GIG",
-   "partida": "2027-02-05 23:00",
-   "chegada": "2027-02-06 00:30",
-   "duracao_min": 90,
-   "paradas": 0
-  },
-  {
-   "preco": 1700,
+   "preco": 1747,
    "companhias": "LATAM",
    "origem": "CWB",
    "destino": "GIG",
@@ -76,7 +56,27 @@
    "paradas": 0
   },
   {
-   "preco": 1739,
+   "preco": 1781,
+   "companhias": "Azul",
+   "origem": "CWB",
+   "destino": "GIG",
+   "partida": "2027-02-05 07:30",
+   "chegada": "2027-02-05 09:00",
+   "duracao_min": 90,
+   "paradas": 0
+  },
+  {
+   "preco": 1781,
+   "companhias": "Azul",
+   "origem": "CWB",
+   "destino": "GIG",
+   "partida": "2027-02-05 23:00",
+   "chegada": "2027-02-06 00:30",
+   "duracao_min": 90,
+   "paradas": 0
+  },
+  {
+   "preco": 1784,
    "companhias": "LATAM",
    "origem": "CWB",
    "destino": "GIG",
@@ -86,13 +86,13 @@
    "paradas": 0
   },
   {
-   "preco": 1815,
-   "companhias": "Azul",
+   "preco": 1877,
+   "companhias": "Gol",
    "origem": "CWB",
    "destino": "GIG",
-   "partida": "2027-02-05 17:00",
-   "chegada": "2027-02-05 18:30",
-   "duracao_min": 90,
+   "partida": "2027-02-05 10:45",
+   "chegada": "2027-02-05 12:05",
+   "duracao_min": 80,
    "paradas": 0
   }
  ],
@@ -463,6 +463,10 @@
   },
   {
    "quando": "2026-12-07T01:36:23.709Z",
+   "preco": 1163
+  },
+  {
+   "quando": "2026-12-07T04:34:24.060Z",
    "preco": 1163
   }
  ],
