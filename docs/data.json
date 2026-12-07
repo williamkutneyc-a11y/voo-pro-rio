@@ -5,7 +5,7 @@
   "ida": "2027-02-05",
   "volta": "2027-02-10"
  },
- "atualizado_em": "2026-12-07T07:54:23.243Z",
+ "atualizado_em": "2026-12-07T16:25:53.320Z",
  "link": "https://www.google.com/travel/flights?hl=pt-br&gl=br&curr=BRL&tfs=CBwQAhonEgoyMDI3LTAyLTA1agcIARIDQ1dCcgcIARIDR0lHcgcIARIDU0RVGicSCjIwMjctMDItMTBqBwgBEgNHSUdqBwgBEgNTRFVyBwgBEgNDV0JAAUgBcAGYAQE&tfu=EgIIAQ",
  "preco_alvo": 900,
  "nivel_google": "high",
@@ -15,6 +15,16 @@
  ],
  "motivos": [],
  "ofertas": [
+  {
+   "preco": 1163,
+   "companhias": "Gol",
+   "origem": "CWB",
+   "destino": "GIG",
+   "partida": "2027-02-05 15:00",
+   "chegada": "2027-02-05 21:45",
+   "duracao_min": 405,
+   "paradas": 2
+  },
   {
    "preco": 1163,
    "companhias": "Gol",
@@ -36,6 +46,16 @@
    "paradas": 2
   },
   {
+   "preco": 1533,
+   "companhias": "Azul",
+   "origem": "CWB",
+   "destino": "GIG",
+   "partida": "2027-02-05 23:00",
+   "chegada": "2027-02-06 00:30",
+   "duracao_min": 90,
+   "paradas": 0
+  },
+  {
    "preco": 1551,
    "companhias": "Gol",
    "origem": "CWB",
@@ -46,22 +66,12 @@
    "paradas": 0
   },
   {
-   "preco": 1815,
+   "preco": 1708,
    "companhias": "Azul",
    "origem": "CWB",
    "destino": "GIG",
    "partida": "2027-02-05 07:30",
    "chegada": "2027-02-05 09:00",
-   "duracao_min": 90,
-   "paradas": 0
-  },
-  {
-   "preco": 1815,
-   "companhias": "Azul",
-   "origem": "CWB",
-   "destino": "GIG",
-   "partida": "2027-02-05 23:00",
-   "chegada": "2027-02-06 00:30",
    "duracao_min": 90,
    "paradas": 0
   },
@@ -82,16 +92,6 @@
    "destino": "GIG",
    "partida": "2027-02-05 18:35",
    "chegada": "2027-02-05 20:00",
-   "duracao_min": 85,
-   "paradas": 0
-  },
-  {
-   "preco": 1937,
-   "companhias": "LATAM",
-   "origem": "CWB",
-   "destino": "GIG",
-   "partida": "2027-02-05 06:00",
-   "chegada": "2027-02-05 07:25",
    "duracao_min": 85,
    "paradas": 0
   }
@@ -471,6 +471,10 @@
   },
   {
    "quando": "2026-12-07T07:54:23.243Z",
+   "preco": 1163
+  },
+  {
+   "quando": "2026-12-07T16:25:53.320Z",
    "preco": 1163
   }
  ],
