@@ -5,7 +5,7 @@
   "ida": "2027-02-05",
   "volta": "2027-02-10"
  },
- "atualizado_em": "2026-12-08T04:24:53.462Z",
+ "atualizado_em": "2026-12-08T07:39:36.337Z",
  "link": "https://www.google.com/travel/flights?hl=pt-br&gl=br&curr=BRL&tfs=CBwQAhonEgoyMDI3LTAyLTA1agcIARIDQ1dCcgcIARIDR0lHcgcIARIDU0RVGicSCjIwMjctMDItMTBqBwgBEgNHSUdqBwgBEgNTRFVyBwgBEgNDV0JAAUgBcAGYAQE&tfu=EgIIAQ",
  "preco_alvo": 900,
  "nivel_google": "high",
@@ -23,16 +23,6 @@
    "partida": "2027-02-05 15:00",
    "chegada": "2027-02-05 21:45",
    "duracao_min": 405,
-   "paradas": 2
-  },
-  {
-   "preco": 1163,
-   "companhias": "Gol",
-   "origem": "CWB",
-   "destino": "GIG",
-   "partida": "2027-02-05 17:50",
-   "chegada": "2027-02-06 06:50",
-   "duracao_min": 780,
    "paradas": 2
   },
   {
@@ -76,16 +66,6 @@
    "paradas": 0
   },
   {
-   "preco": 1877,
-   "companhias": "Gol",
-   "origem": "CWB",
-   "destino": "GIG",
-   "partida": "2027-02-05 18:35",
-   "chegada": "2027-02-05 20:00",
-   "duracao_min": 85,
-   "paradas": 0
-  },
-  {
    "preco": 1937,
    "companhias": "LATAM",
    "origem": "CWB",
@@ -93,6 +73,26 @@
    "partida": "2027-02-05 06:00",
    "chegada": "2027-02-05 07:25",
    "duracao_min": 85,
+   "paradas": 0
+  },
+  {
+   "preco": 1937,
+   "companhias": "LATAM",
+   "origem": "CWB",
+   "destino": "SDU",
+   "partida": "2027-02-05 11:55",
+   "chegada": "2027-02-05 16:35",
+   "duracao_min": 280,
+   "paradas": 1
+  },
+  {
+   "preco": 2045,
+   "companhias": "Azul",
+   "origem": "CWB",
+   "destino": "GIG",
+   "partida": "2027-02-05 07:30",
+   "chegada": "2027-02-05 09:00",
+   "duracao_min": 90,
    "paradas": 0
   }
  ],
@@ -491,6 +491,10 @@
   },
   {
    "quando": "2026-12-08T04:24:53.462Z",
+   "preco": 1163
+  },
+  {
+   "quando": "2026-12-08T07:39:36.337Z",
    "preco": 1163
   }
  ],
