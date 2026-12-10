@@ -5,7 +5,7 @@
   "ida": "2027-02-05",
   "volta": "2027-02-10"
  },
- "atualizado_em": "2026-12-10T10:56:28.190Z",
+ "atualizado_em": "2026-12-10T14:07:22.647Z",
  "link": "https://www.google.com/travel/flights?hl=pt-br&gl=br&curr=BRL&tfs=CBwQAhonEgoyMDI3LTAyLTA1agcIARIDQ1dCcgcIARIDR0lHcgcIARIDU0RVGicSCjIwMjctMDItMTBqBwgBEgNHSUdqBwgBEgNTRFVyBwgBEgNDV0JAAUgBcAGYAQE&tfu=EgIIAQ",
  "preco_alvo": 900,
  "nivel_google": "high",
@@ -76,7 +76,7 @@
    "paradas": 0
   },
   {
-   "preco": 1995,
+   "preco": 2319,
    "companhias": "Azul",
    "origem": "CWB",
    "destino": "GIG",
@@ -86,14 +86,14 @@
    "paradas": 0
   },
   {
-   "preco": 2093,
-   "companhias": "Azul",
+   "preco": 2319,
+   "companhias": "Gol",
    "origem": "CWB",
    "destino": "GIG",
-   "partida": "2027-02-05 07:30",
-   "chegada": "2027-02-05 09:00",
-   "duracao_min": 90,
-   "paradas": 0
+   "partida": "2027-02-05 10:50",
+   "chegada": "2027-02-05 13:55",
+   "duracao_min": 185,
+   "paradas": 1
   }
  ],
  "historico": [
@@ -563,6 +563,10 @@
   },
   {
    "quando": "2026-12-10T10:56:28.190Z",
+   "preco": 1163
+  },
+  {
+   "quando": "2026-12-10T14:07:22.647Z",
    "preco": 1163
   }
  ],
