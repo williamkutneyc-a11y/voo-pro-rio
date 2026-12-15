@@ -5,7 +5,7 @@
   "ida": "2027-02-05",
   "volta": "2027-02-10"
  },
- "atualizado_em": "2026-12-15T01:57:56.121Z",
+ "atualizado_em": "2026-12-15T04:55:56.711Z",
  "link": "https://www.google.com/travel/flights?hl=pt-br&gl=br&curr=BRL&tfs=CBwQAhonEgoyMDI3LTAyLTA1agcIARIDQ1dCcgcIARIDR0lHcgcIARIDU0RVGicSCjIwMjctMDItMTBqBwgBEgNHSUdqBwgBEgNTRFVyBwgBEgNDV0JAAUgBcAGYAQE&tfu=EgIIAQ",
  "preco_alvo": 900,
  "nivel_google": "high",
@@ -13,12 +13,10 @@
   425,
   900
  ],
- "motivos": [
-  "11% abaixo da média recente"
- ],
+ "motivos": [],
  "ofertas": [
   {
-   "preco": 1030,
+   "preco": 1163,
    "companhias": "Gol",
    "origem": "CWB",
    "destino": "GIG",
@@ -28,7 +26,7 @@
    "paradas": 2
   },
   {
-   "preco": 1209,
+   "preco": 1342,
    "companhias": "Gol",
    "origem": "CWB",
    "destino": "GIG",
@@ -38,7 +36,7 @@
    "paradas": 2
   },
   {
-   "preco": 1391,
+   "preco": 1551,
    "companhias": "Gol",
    "origem": "CWB",
    "destino": "GIG",
@@ -48,17 +46,7 @@
    "paradas": 0
   },
   {
-   "preco": 1418,
-   "companhias": "Gol",
-   "origem": "CWB",
-   "destino": "GIG",
-   "partida": "2027-02-05 07:00",
-   "chegada": "2027-02-05 12:10",
-   "duracao_min": 310,
-   "paradas": 2
-  },
-  {
-   "preco": 1699,
+   "preco": 1877,
    "companhias": "Gol",
    "origem": "CWB",
    "destino": "GIG",
@@ -68,7 +56,7 @@
    "paradas": 0
   },
   {
-   "preco": 1727,
+   "preco": 1910,
    "companhias": "LATAM",
    "origem": "CWB",
    "destino": "GIG",
@@ -78,7 +66,7 @@
    "paradas": 0
   },
   {
-   "preco": 1731,
+   "preco": 1914,
    "companhias": "LATAM",
    "origem": "CWB",
    "destino": "GIG",
@@ -88,7 +76,17 @@
    "paradas": 0
   },
   {
-   "preco": 1902,
+   "preco": 1991,
+   "companhias": "Gol",
+   "origem": "CWB",
+   "destino": "SDU",
+   "partida": "2027-02-05 12:15",
+   "chegada": "2027-02-05 19:10",
+   "duracao_min": 415,
+   "paradas": 2
+  },
+  {
+   "preco": 2107,
    "companhias": "Azul",
    "origem": "CWB",
    "destino": "GIG",
@@ -698,10 +696,11 @@
   {
    "quando": "2026-12-15T01:57:56.121Z",
    "preco": 1030
+  },
+  {
+   "quando": "2026-12-15T04:55:56.711Z",
+   "preco": 1163
   }
  ],
- "ultimo_aviso": {
-  "preco": 1030,
-  "quando": "2026-12-14T19:41:46.157Z"
- }
+ "ultimo_aviso": null
 }
