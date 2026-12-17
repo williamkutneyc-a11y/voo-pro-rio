@@ -5,7 +5,7 @@
   "ida": "2027-02-05",
   "volta": "2027-02-10"
  },
- "atualizado_em": "2026-12-17T01:17:07.371Z",
+ "atualizado_em": "2026-12-17T09:59:51.557Z",
  "link": "https://www.google.com/travel/flights?hl=pt-br&gl=br&curr=BRL&tfs=CBwQAhonEgoyMDI3LTAyLTA1agcIARIDQ1dCcgcIARIDR0lHcgcIARIDU0RVGicSCjIwMjctMDItMTBqBwgBEgNHSUdqBwgBEgNTRFVyBwgBEgNDV0JAAUgBcAGYAQE&tfu=EgIIAQ",
  "preco_alvo": 900,
  "nivel_google": "high",
@@ -16,7 +16,7 @@
  "motivos": [],
  "ofertas": [
   {
-   "preco": 1464,
+   "preco": 1661,
    "companhias": "Gol",
    "origem": "CWB",
    "destino": "GIG",
@@ -26,13 +26,23 @@
    "paradas": 2
   },
   {
-   "preco": 1464,
+   "preco": 1661,
    "companhias": "Gol",
    "origem": "CWB",
    "destino": "GIG",
    "partida": "2027-02-05 19:35",
    "chegada": "2027-02-06 06:05",
    "duracao_min": 630,
+   "paradas": 2
+  },
+  {
+   "preco": 1891,
+   "companhias": "Gol",
+   "origem": "CWB",
+   "destino": "GIG",
+   "partida": "2027-02-05 15:00",
+   "chegada": "2027-02-05 20:20",
+   "duracao_min": 320,
    "paradas": 2
   },
   {
@@ -56,17 +66,7 @@
    "paradas": 0
   },
   {
-   "preco": 2052,
-   "companhias": "Gol",
-   "origem": "CWB",
-   "destino": "GIG",
-   "partida": "2027-02-05 10:55",
-   "chegada": "2027-02-05 12:15",
-   "duracao_min": 80,
-   "paradas": 0
-  },
-  {
-   "preco": 2052,
+   "preco": 2250,
    "companhias": "Gol",
    "origem": "CWB",
    "destino": "GIG",
@@ -76,22 +76,22 @@
    "paradas": 0
   },
   {
-   "preco": 2052,
+   "preco": 2250,
+   "companhias": "Gol",
+   "origem": "CWB",
+   "destino": "GIG",
+   "partida": "2027-02-05 10:55",
+   "chegada": "2027-02-05 12:15",
+   "duracao_min": 80,
+   "paradas": 0
+  },
+  {
+   "preco": 2250,
    "companhias": "Gol",
    "origem": "CWB",
    "destino": "GIG",
    "partida": "2027-02-05 18:35",
    "chegada": "2027-02-05 20:00",
-   "duracao_min": 85,
-   "paradas": 0
-  },
-  {
-   "preco": 2270,
-   "companhias": "LATAM",
-   "origem": "CWB",
-   "destino": "GIG",
-   "partida": "2027-02-05 13:20",
-   "chegada": "2027-02-05 14:45",
    "duracao_min": 85,
    "paradas": 0
   }
@@ -756,6 +756,10 @@
   {
    "quando": "2026-12-17T01:17:07.371Z",
    "preco": 1464
+  },
+  {
+   "quando": "2026-12-17T09:59:51.557Z",
+   "preco": 1661
   }
  ],
  "ultimo_aviso": null
