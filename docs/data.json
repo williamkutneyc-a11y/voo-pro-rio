@@ -5,7 +5,7 @@
   "ida": "2027-02-05",
   "volta": "2027-02-10"
  },
- "atualizado_em": "2026-12-18T13:10:16.005Z",
+ "atualizado_em": "2026-12-18T15:50:48.475Z",
  "link": "https://www.google.com/travel/flights?hl=pt-br&gl=br&curr=BRL&tfs=CBwQAhonEgoyMDI3LTAyLTA1agcIARIDQ1dCcgcIARIDR0lHcgcIARIDU0RVGicSCjIwMjctMDItMTBqBwgBEgNHSUdqBwgBEgNTRFVyBwgBEgNDV0JAAUgBcAGYAQE&tfu=EgIIAQ",
  "preco_alvo": 900,
  "nivel_google": "high",
@@ -26,6 +26,26 @@
    "paradas": 2
   },
   {
+   "preco": 1464,
+   "companhias": "Gol",
+   "origem": "CWB",
+   "destino": "GIG",
+   "partida": "2027-02-05 07:00",
+   "chegada": "2027-02-05 12:10",
+   "duracao_min": 310,
+   "paradas": 2
+  },
+  {
+   "preco": 1646,
+   "companhias": "Azul",
+   "origem": "CWB",
+   "destino": "GIG",
+   "partida": "2027-02-05 23:00",
+   "chegada": "2027-02-06 00:30",
+   "duracao_min": 90,
+   "paradas": 0
+  },
+  {
    "preco": 1694,
    "companhias": "Gol",
    "origem": "CWB",
@@ -36,36 +56,6 @@
    "paradas": 0
   },
   {
-   "preco": 1694,
-   "companhias": "Gol",
-   "origem": "CWB",
-   "destino": "GIG",
-   "partida": "2027-02-05 07:00",
-   "chegada": "2027-02-05 12:10",
-   "duracao_min": 310,
-   "paradas": 2
-  },
-  {
-   "preco": 1896,
-   "companhias": "Azul",
-   "origem": "CWB",
-   "destino": "GIG",
-   "partida": "2027-02-05 23:00",
-   "chegada": "2027-02-06 00:30",
-   "duracao_min": 90,
-   "paradas": 0
-  },
-  {
-   "preco": 1904,
-   "companhias": "Azul",
-   "origem": "CWB",
-   "destino": "GIG",
-   "partida": "2027-02-05 07:30",
-   "chegada": "2027-02-05 09:00",
-   "duracao_min": 90,
-   "paradas": 0
-  },
-  {
    "preco": 1910,
    "companhias": "LATAM",
    "origem": "CWB",
@@ -73,6 +63,16 @@
    "partida": "2027-02-05 06:00",
    "chegada": "2027-02-05 07:25",
    "duracao_min": 85,
+   "paradas": 0
+  },
+  {
+   "preco": 2048,
+   "companhias": "Azul",
+   "origem": "CWB",
+   "destino": "GIG",
+   "partida": "2027-02-05 17:00",
+   "chegada": "2027-02-05 18:30",
+   "duracao_min": 90,
    "paradas": 0
   },
   {
@@ -791,6 +791,10 @@
   },
   {
    "quando": "2026-12-18T13:10:16.005Z",
+   "preco": 1267
+  },
+  {
+   "quando": "2026-12-18T15:50:48.475Z",
    "preco": 1267
   }
  ],
