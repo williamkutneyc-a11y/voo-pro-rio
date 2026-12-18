@@ -5,7 +5,7 @@
   "ida": "2027-02-05",
   "volta": "2027-02-10"
  },
- "atualizado_em": "2026-12-18T01:16:04.520Z",
+ "atualizado_em": "2026-12-18T03:59:24.818Z",
  "link": "https://www.google.com/travel/flights?hl=pt-br&gl=br&curr=BRL&tfs=CBwQAhonEgoyMDI3LTAyLTA1agcIARIDQ1dCcgcIARIDR0lHcgcIARIDU0RVGicSCjIwMjctMDItMTBqBwgBEgNHSUdqBwgBEgNTRFVyBwgBEgNDV0JAAUgBcAGYAQE&tfu=EgIIAQ",
  "preco_alvo": 900,
  "nivel_google": "high",
@@ -20,13 +20,23 @@
    "companhias": "Gol",
    "origem": "CWB",
    "destino": "GIG",
+   "partida": "2027-02-05 07:00",
+   "chegada": "2027-02-05 12:10",
+   "duracao_min": 310,
+   "paradas": 2
+  },
+  {
+   "preco": 1464,
+   "companhias": "Gol",
+   "origem": "CWB",
+   "destino": "GIG",
    "partida": "2027-02-05 19:35",
    "chegada": "2027-02-06 06:05",
    "duracao_min": 630,
    "paradas": 2
   },
   {
-   "preco": 1615,
+   "preco": 1694,
    "companhias": "Gol",
    "origem": "CWB",
    "destino": "GIG",
@@ -36,34 +46,14 @@
    "paradas": 0
   },
   {
-   "preco": 1661,
+   "preco": 1694,
    "companhias": "Gol",
    "origem": "CWB",
    "destino": "GIG",
-   "partida": "2027-02-05 07:00",
-   "chegada": "2027-02-05 12:10",
-   "duracao_min": 310,
-   "paradas": 2
-  },
-  {
-   "preco": 1896,
-   "companhias": "Azul",
-   "origem": "CWB",
-   "destino": "GIG",
-   "partida": "2027-02-05 23:00",
-   "chegada": "2027-02-06 00:30",
-   "duracao_min": 90,
-   "paradas": 0
-  },
-  {
-   "preco": 1904,
-   "companhias": "Azul",
-   "origem": "CWB",
-   "destino": "GIG",
-   "partida": "2027-02-05 07:30",
-   "chegada": "2027-02-05 09:00",
-   "duracao_min": 90,
-   "paradas": 0
+   "partida": "2027-02-05 17:50",
+   "chegada": "2027-02-05 22:15",
+   "duracao_min": 265,
+   "paradas": 1
   },
   {
    "preco": 1910,
@@ -76,13 +66,23 @@
    "paradas": 0
   },
   {
-   "preco": 2249,
-   "companhias": "Gol",
+   "preco": 2099,
+   "companhias": "Azul",
    "origem": "CWB",
    "destino": "GIG",
-   "partida": "2027-02-05 10:55",
-   "chegada": "2027-02-05 12:15",
-   "duracao_min": 80,
+   "partida": "2027-02-05 23:00",
+   "chegada": "2027-02-06 00:30",
+   "duracao_min": 90,
+   "paradas": 0
+  },
+  {
+   "preco": 2109,
+   "companhias": "Azul",
+   "origem": "CWB",
+   "destino": "GIG",
+   "partida": "2027-02-05 07:30",
+   "chegada": "2027-02-05 09:00",
+   "duracao_min": 90,
    "paradas": 0
   },
   {
@@ -90,9 +90,9 @@
    "companhias": "Gol",
    "origem": "CWB",
    "destino": "GIG",
-   "partida": "2027-02-05 18:35",
-   "chegada": "2027-02-05 20:00",
-   "duracao_min": 85,
+   "partida": "2027-02-05 10:55",
+   "chegada": "2027-02-05 12:15",
+   "duracao_min": 80,
    "paradas": 0
   }
  ],
@@ -775,6 +775,10 @@
   },
   {
    "quando": "2026-12-18T01:16:04.520Z",
+   "preco": 1464
+  },
+  {
+   "quando": "2026-12-18T03:59:24.818Z",
    "preco": 1464
   }
  ],
