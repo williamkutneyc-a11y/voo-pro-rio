@@ -5,7 +5,7 @@
   "ida": "2027-02-05",
   "volta": "2027-02-10"
  },
- "atualizado_em": "2026-12-23T07:25:25.033Z",
+ "atualizado_em": "2026-12-23T10:01:25.127Z",
  "link": "https://www.google.com/travel/flights?hl=pt-br&gl=br&curr=BRL&tfs=CBwQAhonEgoyMDI3LTAyLTA1agcIARIDQ1dCcgcIARIDR0lHcgcIARIDU0RVGicSCjIwMjctMDItMTBqBwgBEgNHSUdqBwgBEgNTRFVyBwgBEgNDV0JAAUgBcAGYAQE&tfu=EgIIAQ",
  "preco_alvo": 900,
  "nivel_google": "high",
@@ -46,6 +46,16 @@
    "paradas": 0
   },
   {
+   "preco": 2240,
+   "companhias": "Azul",
+   "origem": "CWB",
+   "destino": "GIG",
+   "partida": "2027-02-05 17:00",
+   "chegada": "2027-02-05 18:30",
+   "duracao_min": 90,
+   "paradas": 0
+  },
+  {
    "preco": 2272,
    "companhias": "LATAM",
    "origem": "CWB",
@@ -53,6 +63,16 @@
    "partida": "2027-02-05 06:00",
    "chegada": "2027-02-05 07:25",
    "duracao_min": 85,
+   "paradas": 0
+  },
+  {
+   "preco": 2301,
+   "companhias": "Azul",
+   "origem": "CWB",
+   "destino": "GIG",
+   "partida": "2027-02-05 23:00",
+   "chegada": "2027-02-06 00:30",
+   "duracao_min": 90,
    "paradas": 0
   },
   {
@@ -66,34 +86,14 @@
    "paradas": 0
   },
   {
-   "preco": 2481,
+   "preco": 2538,
    "companhias": "Azul",
    "origem": "CWB",
    "destino": "GIG",
-   "partida": "2027-02-05 17:00",
-   "chegada": "2027-02-05 18:30",
+   "partida": "2027-02-05 07:30",
+   "chegada": "2027-02-05 09:00",
    "duracao_min": 90,
    "paradas": 0
-  },
-  {
-   "preco": 2539,
-   "companhias": "Gol",
-   "origem": "CWB",
-   "destino": "GIG",
-   "partida": "2027-02-05 18:35",
-   "chegada": "2027-02-05 20:00",
-   "duracao_min": 85,
-   "paradas": 0
-  },
-  {
-   "preco": 2548,
-   "companhias": "LATAM",
-   "origem": "CWB",
-   "destino": "SDU",
-   "partida": "2027-02-05 07:50",
-   "chegada": "2027-02-05 14:10",
-   "duracao_min": 380,
-   "paradas": 1
   }
  ],
  "historico": [
@@ -943,6 +943,10 @@
   },
   {
    "quando": "2026-12-23T07:25:25.033Z",
+   "preco": 1464
+  },
+  {
+   "quando": "2026-12-23T10:01:25.127Z",
    "preco": 1464
   }
  ],
